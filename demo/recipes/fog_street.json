@@ -1,0 +1,23 @@
+{
+  "input": "../../samples/street_corner_synthetic.ply",
+  "output": "../work/fog_street.ply",
+  "seed": 0,
+  "steps": [
+    {
+      "op": "fog"
+    },
+    {
+      "op": "render",
+      "path": "../fog_street.png",
+      "width": 960,
+      "height": 640,
+      "frame": "input",
+      "background": [
+        0.62,
+        0.7,
+        0.82
+      ],
+      "backend": "cpu"
+    }
+  ]
+}

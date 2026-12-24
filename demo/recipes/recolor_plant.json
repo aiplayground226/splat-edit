@@ -1,0 +1,50 @@
+{
+  "input": "../../samples/dxgl_potted_plant.ply",
+  "output": "../work/recolor_plant.ply",
+  "steps": [
+    {
+      "op": "recolor",
+      "select": {
+        "and": [
+          {
+            "type": "color",
+            "hue": 105,
+            "hue_tolerance": 60,
+            "saturation": [
+              0.12,
+              1.0
+            ]
+          },
+          {
+            "type": "height",
+            "min": 0.3,
+            "relative": true
+          }
+        ]
+      },
+      "color": [
+        0.9,
+        0.42,
+        0.08
+      ],
+      "strength": 0.85,
+      "mode": "match"
+    },
+    {
+      "op": "render",
+      "path": "../recolor_plant.png",
+      "width": 960,
+      "height": 640,
+      "frame": "input",
+      "background": [
+        0.62,
+        0.7,
+        0.82
+      ],
+      "backend": "cpu"
+    },
+    {
+      "op": "check"
+    }
+  ]
+}

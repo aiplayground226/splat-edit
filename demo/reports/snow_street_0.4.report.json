@@ -1,0 +1,406 @@
+{
+  "input": "samples/street_corner_synthetic.ply",
+  "up": "+z",
+  "input_splats": 413981,
+  "steps": [
+    {
+      "step": 0,
+      "op": "snow",
+      "snow_splats_added": 600282,
+      "snow_cells": 107255,
+      "support_cells": 110819,
+      "cell_size": 0.01979999888608896,
+      "max_thickness": 0.15876032621974637,
+      "snow_depth_p50": 0.11373162413419984,
+      "snow_depth_max": 0.15161453074544248,
+      "spill_cleanup": true,
+      "spill_removed": 0,
+      "spill_threshold": 0.39103528625553297,
+      "spill_flagged": 0,
+      "spill_kept_above_soil": 0,
+      "vegetation_splats": 6,
+      "vegetation_whitened": 5,
+      "vegetation_buried": 0,
+      "splats_before": 413981,
+      "splats_after": 1014263
+    },
+    {
+      "step": 1,
+      "op": "render",
+      "rendered": "demo/snow_street_0.4.png",
+      "backend": "cpu",
+      "frame": "input",
+      "splats_before": 1014263,
+      "splats_after": 1014263
+    },
+    {
+      "step": 2,
+      "op": "check",
+      "shape": {
+        "clusters_checked": 6,
+        "clusters_flagged": 0,
+        "added_splats": 600282,
+        "cluster_radius": 0.03590930032158176,
+        "drift_tolerance": 0.08,
+        "clusters": [
+          {
+            "cluster": 0,
+            "splats": 377514,
+            "kept": 377514,
+            "removed": 0,
+            "thin_structure": false,
+            "pca_ratio_before": [
+              0.8902,
+              0.5303
+            ],
+            "pca_ratio_after": [
+              0.8902,
+              0.5303
+            ],
+            "aspect_drift": 0.0,
+            "size_ratio": 1.0,
+            "median_move": 0.0,
+            "median_splat_scale_ratio": 1.0,
+            "status": "ok"
+          },
+          {
+            "cluster": 2,
+            "splats": 21577,
+            "kept": 21577,
+            "removed": 0,
+            "thin_structure": false,
+            "pca_ratio_before": [
+              0.3533,
+              0.1883
+            ],
+            "pca_ratio_after": [
+              0.3533,
+              0.1883
+            ],
+            "aspect_drift": 0.0,
+            "size_ratio": 1.0,
+            "median_move": 0.0,
+            "median_splat_scale_ratio": 1.0,
+            "status": "ok"
+          },
+          {
+            "cluster": 1,
+            "splats": 11005,
+            "kept": 11005,
+            "removed": 0,
+            "thin_structure": true,
+            "pca_ratio_before": [
+              0.2194,
+              0.0154
+            ],
+            "pca_ratio_after": [
+              0.2194,
+              0.0154
+            ],
+            "aspect_drift": 0.0,
+            "size_ratio": 1.0,
+            "median_move": 0.0,
+            "median_splat_scale_ratio": 1.0,
+            "status": "ok"
+          },
+          {
+            "cluster": 4,
+            "splats": 1817,
+            "kept": 1817,
+            "removed": 0,
+            "thin_structure": true,
+            "pca_ratio_before": [
+              0.0216,
+              0.0219
+            ],
+            "pca_ratio_after": [
+              0.0216,
+              0.0219
+            ],
+            "aspect_drift": 0.0,
+            "size_ratio": 1.0,
+            "median_move": 0.0,
+            "median_splat_scale_ratio": 1.0,
+            "status": "ok"
+          },
+          {
+            "cluster": 3,
+            "splats": 1310,
+            "kept": 1310,
+            "removed": 0,
+            "thin_structure": false,
+            "pca_ratio_before": [
+              0.4128,
+              0.1412
+            ],
+            "pca_ratio_after": [
+              0.4128,
+              0.1412
+            ],
+            "aspect_drift": 0.0,
+            "size_ratio": 1.0,
+            "median_move": 0.0,
+            "median_splat_scale_ratio": 1.0,
+            "status": "ok"
+          },
+          {
+            "cluster": 5,
+            "splats": 758,
+            "kept": 758,
+            "removed": 0,
+            "thin_structure": false,
+            "pca_ratio_before": [
+              0.317,
+              0.1811
+            ],
+            "pca_ratio_after": [
+              0.317,
+              0.1811
+            ],
+            "aspect_drift": 0.0,
+            "size_ratio": 1.0,
+            "median_move": 0.0,
+            "median_splat_scale_ratio": 1.0,
+            "status": "ok"
+          }
+        ],
+        "passed": true
+      },
+      "thin_parts": {
+        "thin_parts": 4,
+        "flagged": 0,
+        "growth_tolerance": 0.35,
+        "parts": [
+          {
+            "part": 217,
+            "kind": "upright",
+            "splats": 256,
+            "half_width_before": 0.168875,
+            "growth_original_splats": 0.0,
+            "added_alongside": 15,
+            "sideways_growth_from_added": -0.3118,
+            "status": "ok"
+          },
+          {
+            "part": 92,
+            "kind": "flat",
+            "splats": 124,
+            "half_width_before": 0.31191,
+            "growth_original_splats": 0.0,
+            "added_alongside": 37392,
+            "sideways_growth_from_added": 1.7964,
+            "status": "ok"
+          },
+          {
+            "part": 224,
+            "kind": "flat",
+            "splats": 118,
+            "half_width_before": 0.331805,
+            "growth_original_splats": 0.0,
+            "added_alongside": 32701,
+            "sideways_growth_from_added": 1.8018,
+            "status": "ok"
+          },
+          {
+            "part": 226,
+            "kind": "flat",
+            "splats": 25,
+            "half_width_before": 0.054965,
+            "growth_original_splats": 0.0,
+            "added_alongside": 1644,
+            "sideways_growth_from_added": 2.7813,
+            "status": "ok"
+          }
+        ],
+        "passed": true
+      },
+      "splats_before": 1014263,
+      "splats_after": 1014263
+    }
+  ],
+  "output": "demo/work/snow_street_0.4.ply",
+  "shape_check": {
+    "clusters_checked": 6,
+    "clusters_flagged": 0,
+    "added_splats": 600282,
+    "cluster_radius": 0.03590930032158176,
+    "drift_tolerance": 0.08,
+    "clusters": [
+      {
+        "cluster": 0,
+        "splats": 377514,
+        "kept": 377514,
+        "removed": 0,
+        "thin_structure": false,
+        "pca_ratio_before": [
+          0.8902,
+          0.5303
+        ],
+        "pca_ratio_after": [
+          0.8902,
+          0.5303
+        ],
+        "aspect_drift": 0.0,
+        "size_ratio": 1.0,
+        "median_move": 0.0,
+        "median_splat_scale_ratio": 1.0,
+        "status": "ok"
+      },
+      {
+        "cluster": 2,
+        "splats": 21577,
+        "kept": 21577,
+        "removed": 0,
+        "thin_structure": false,
+        "pca_ratio_before": [
+          0.3533,
+          0.1883
+        ],
+        "pca_ratio_after": [
+          0.3533,
+          0.1883
+        ],
+        "aspect_drift": 0.0,
+        "size_ratio": 1.0,
+        "median_move": 0.0,
+        "median_splat_scale_ratio": 1.0,
+        "status": "ok"
+      },
+      {
+        "cluster": 1,
+        "splats": 11005,
+        "kept": 11005,
+        "removed": 0,
+        "thin_structure": true,
+        "pca_ratio_before": [
+          0.2194,
+          0.0154
+        ],
+        "pca_ratio_after": [
+          0.2194,
+          0.0154
+        ],
+        "aspect_drift": 0.0,
+        "size_ratio": 1.0,
+        "median_move": 0.0,
+        "median_splat_scale_ratio": 1.0,
+        "status": "ok"
+      },
+      {
+        "cluster": 4,
+        "splats": 1817,
+        "kept": 1817,
+        "removed": 0,
+        "thin_structure": true,
+        "pca_ratio_before": [
+          0.0216,
+          0.0219
+        ],
+        "pca_ratio_after": [
+          0.0216,
+          0.0219
+        ],
+        "aspect_drift": 0.0,
+        "size_ratio": 1.0,
+        "median_move": 0.0,
+        "median_splat_scale_ratio": 1.0,
+        "status": "ok"
+      },
+      {
+        "cluster": 3,
+        "splats": 1310,
+        "kept": 1310,
+        "removed": 0,
+        "thin_structure": false,
+        "pca_ratio_before": [
+          0.4128,
+          0.1412
+        ],
+        "pca_ratio_after": [
+          0.4128,
+          0.1412
+        ],
+        "aspect_drift": 0.0,
+        "size_ratio": 1.0,
+        "median_move": 0.0,
+        "median_splat_scale_ratio": 1.0,
+        "status": "ok"
+      },
+      {
+        "cluster": 5,
+        "splats": 758,
+        "kept": 758,
+        "removed": 0,
+        "thin_structure": false,
+        "pca_ratio_before": [
+          0.317,
+          0.1811
+        ],
+        "pca_ratio_after": [
+          0.317,
+          0.1811
+        ],
+        "aspect_drift": 0.0,
+        "size_ratio": 1.0,
+        "median_move": 0.0,
+        "median_splat_scale_ratio": 1.0,
+        "status": "ok"
+      }
+    ],
+    "passed": true
+  },
+  "thin_parts_check": {
+    "thin_parts": 4,
+    "flagged": 0,
+    "growth_tolerance": 0.35,
+    "parts": [
+      {
+        "part": 217,
+        "kind": "upright",
+        "splats": 256,
+        "half_width_before": 0.168875,
+        "growth_original_splats": 0.0,
+        "added_alongside": 15,
+        "sideways_growth_from_added": -0.3118,
+        "status": "ok"
+      },
+      {
+        "part": 92,
+        "kind": "flat",
+        "splats": 124,
+        "half_width_before": 0.31191,
+        "growth_original_splats": 0.0,
+        "added_alongside": 37392,
+        "sideways_growth_from_added": 1.7964,
+        "status": "ok"
+      },
+      {
+        "part": 224,
+        "kind": "flat",
+        "splats": 118,
+        "half_width_before": 0.331805,
+        "growth_original_splats": 0.0,
+        "added_alongside": 32701,
+        "sideways_growth_from_added": 1.8018,
+        "status": "ok"
+      },
+      {
+        "part": 226,
+        "kind": "flat",
+        "splats": 25,
+        "half_width_before": 0.054965,
+        "growth_original_splats": 0.0,
+        "added_alongside": 1644,
+        "sideways_growth_from_added": 2.7813,
+        "status": "ok"
+      }
+    ],
+    "passed": true
+  },
+  "output_splats": 1014263,
+  "outputs": [
+    "demo/snow_street_0.4.png",
+    "demo/work/snow_street_0.4.ply"
+  ],
+  "seconds": 19.76
+}

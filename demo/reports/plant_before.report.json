@@ -1,0 +1,231 @@
+{
+  "input": "samples/dxgl_potted_plant.ply",
+  "up": "+z",
+  "input_splats": 51278,
+  "steps": [
+    {
+      "step": 0,
+      "op": "render",
+      "rendered": "demo/work/before_plant.png",
+      "backend": "cpu",
+      "frame": "input",
+      "splats_before": 51278,
+      "splats_after": 51278
+    }
+  ],
+  "output": "demo/work/plant_before.ply",
+  "shape_check": {
+    "clusters_checked": 1,
+    "clusters_flagged": 0,
+    "added_splats": 0,
+    "cluster_radius": 0.013717754471956762,
+    "drift_tolerance": 0.08,
+    "clusters": [
+      {
+        "cluster": 0,
+        "splats": 50292,
+        "kept": 50292,
+        "removed": 0,
+        "thin_structure": false,
+        "pca_ratio_before": [
+          0.6265,
+          0.6202
+        ],
+        "pca_ratio_after": [
+          0.6265,
+          0.6202
+        ],
+        "aspect_drift": 0.0,
+        "size_ratio": 1.0,
+        "median_move": 0.0,
+        "median_splat_scale_ratio": 1.0,
+        "status": "ok"
+      }
+    ],
+    "passed": true
+  },
+  "thin_parts_check": {
+    "thin_parts": 17,
+    "flagged": 0,
+    "growth_tolerance": 0.35,
+    "parts": [
+      {
+        "part": 126,
+        "kind": "flat",
+        "splats": 45,
+        "half_width_before": 0.002238,
+        "growth_original_splats": 0.0,
+        "added_alongside": 0,
+        "sideways_growth_from_added": 0.0,
+        "status": "ok"
+      },
+      {
+        "part": 15,
+        "kind": "upright",
+        "splats": 45,
+        "half_width_before": 0.001862,
+        "growth_original_splats": 0.0,
+        "added_alongside": 0,
+        "sideways_growth_from_added": 0.0,
+        "status": "ok"
+      },
+      {
+        "part": 60,
+        "kind": "upright",
+        "splats": 41,
+        "half_width_before": 0.004514,
+        "growth_original_splats": 0.0,
+        "added_alongside": 0,
+        "sideways_growth_from_added": 0.0,
+        "status": "ok"
+      },
+      {
+        "part": 38,
+        "kind": "flat",
+        "splats": 38,
+        "half_width_before": 0.002031,
+        "growth_original_splats": 0.0,
+        "added_alongside": 0,
+        "sideways_growth_from_added": 0.0,
+        "status": "ok"
+      },
+      {
+        "part": 81,
+        "kind": "upright",
+        "splats": 36,
+        "half_width_before": 0.002078,
+        "growth_original_splats": 0.0,
+        "added_alongside": 0,
+        "sideways_growth_from_added": 0.0,
+        "status": "ok"
+      },
+      {
+        "part": 35,
+        "kind": "flat",
+        "splats": 36,
+        "half_width_before": 0.00227,
+        "growth_original_splats": 0.0,
+        "added_alongside": 0,
+        "sideways_growth_from_added": 0.0,
+        "status": "ok"
+      },
+      {
+        "part": 24,
+        "kind": "flat",
+        "splats": 35,
+        "half_width_before": 0.002515,
+        "growth_original_splats": 0.0,
+        "added_alongside": 0,
+        "sideways_growth_from_added": 0.0,
+        "status": "ok"
+      },
+      {
+        "part": 29,
+        "kind": "flat",
+        "splats": 35,
+        "half_width_before": 0.002151,
+        "growth_original_splats": 0.0,
+        "added_alongside": 0,
+        "sideways_growth_from_added": 0.0,
+        "status": "ok"
+      },
+      {
+        "part": 26,
+        "kind": "flat",
+        "splats": 35,
+        "half_width_before": 0.002571,
+        "growth_original_splats": 0.0,
+        "added_alongside": 0,
+        "sideways_growth_from_added": 0.0,
+        "status": "ok"
+      },
+      {
+        "part": 65,
+        "kind": "upright",
+        "splats": 34,
+        "half_width_before": 0.002329,
+        "growth_original_splats": 0.0,
+        "added_alongside": 0,
+        "sideways_growth_from_added": 0.0,
+        "status": "ok"
+      },
+      {
+        "part": 20,
+        "kind": "flat",
+        "splats": 33,
+        "half_width_before": 0.0025,
+        "growth_original_splats": 0.0,
+        "added_alongside": 0,
+        "sideways_growth_from_added": 0.0,
+        "status": "ok"
+      },
+      {
+        "part": 12,
+        "kind": "upright",
+        "splats": 32,
+        "half_width_before": 0.00195,
+        "growth_original_splats": 0.0,
+        "added_alongside": 0,
+        "sideways_growth_from_added": 0.0,
+        "status": "ok"
+      },
+      {
+        "part": 19,
+        "kind": "flat",
+        "splats": 32,
+        "half_width_before": 0.002447,
+        "growth_original_splats": 0.0,
+        "added_alongside": 0,
+        "sideways_growth_from_added": 0.0,
+        "status": "ok"
+      },
+      {
+        "part": 89,
+        "kind": "upright",
+        "splats": 29,
+        "half_width_before": 0.00231,
+        "growth_original_splats": 0.0,
+        "added_alongside": 0,
+        "sideways_growth_from_added": 0.0,
+        "status": "ok"
+      },
+      {
+        "part": 79,
+        "kind": "flat",
+        "splats": 29,
+        "half_width_before": 0.002035,
+        "growth_original_splats": 0.0,
+        "added_alongside": 0,
+        "sideways_growth_from_added": 0.0,
+        "status": "ok"
+      },
+      {
+        "part": 25,
+        "kind": "flat",
+        "splats": 28,
+        "half_width_before": 0.002021,
+        "growth_original_splats": 0.0,
+        "added_alongside": 0,
+        "sideways_growth_from_added": 0.0,
+        "status": "ok"
+      },
+      {
+        "part": 124,
+        "kind": "flat",
+        "splats": 26,
+        "half_width_before": 0.002061,
+        "growth_original_splats": 0.0,
+        "added_alongside": 0,
+        "sideways_growth_from_added": 0.0,
+        "status": "ok"
+      }
+    ],
+    "passed": true
+  },
+  "output_splats": 51278,
+  "outputs": [
+    "demo/work/before_plant.png",
+    "demo/work/plant_before.ply"
+  ],
+  "seconds": 1.05
+}

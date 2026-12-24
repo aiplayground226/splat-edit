@@ -1,0 +1,38 @@
+{
+  "input": "../../samples/dxgl_potted_plant_with_floaters.ply",
+  "output": "../work/cleanup_plant.ply",
+  "steps": [
+    {
+      "op": "render",
+      "path": "../work/cleanup_before.png",
+      "width": 960,
+      "height": 640,
+      "background": [
+        0.62,
+        0.7,
+        0.82
+      ],
+      "backend": "cpu"
+    },
+    {
+      "op": "clean",
+      "remove_small_clusters": true
+    },
+    {
+      "op": "render",
+      "path": "../work/cleanup_after.png",
+      "width": 960,
+      "height": 640,
+      "frame": "input",
+      "background": [
+        0.62,
+        0.7,
+        0.82
+      ],
+      "backend": "cpu"
+    },
+    {
+      "op": "check"
+    }
+  ]
+}

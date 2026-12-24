@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "splat-edit"
+version = "0.1.0"
+description = "Local, scene-aware editor for 3D Gaussian splat PLY files"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Ben Hayward / AI Playground LLC" }]
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "scipy",
+    "plyfile",
+    "pillow",
+    "numba",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+gsplat = ["torch", "gsplat"]
+
+[project.urls]
+Homepage = "https://aiplayground.spot"
+"Public releases" = "https://aiplayground.spot/public-releases"
+
+[project.scripts]
+splat-edit = "splat_edit.cli:main"
+
+[tool.setuptools]
+packages = ["splat_edit"]
